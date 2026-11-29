@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-11-28T04:03:14.452Z",
+  "updatedAt": "2026-11-29T01:31:18.361Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -60,7 +60,7 @@
       "color": "#FF8A3D",
       "ds": 1,
       "nc": 0,
-      "usd": 210,
+      "usd": 342,
       "samples": [
         {
           "id": "muuydpggt1ff",
@@ -88,6 +88,18 @@
           "product": "Baby shampoos",
           "usd": 36,
           "at": "2026-10-11"
+        },
+        {
+          "id": "mx15y0gpw0iv",
+          "product": "1x Big Shampoo, 1x Small Shampoo, 1x Small Conditioner",
+          "usd": 70,
+          "at": "2026-11-28"
+        },
+        {
+          "id": "mx15y0gpw7nb",
+          "product": "Creatine",
+          "usd": 62,
+          "at": "2026-11-28"
         }
       ]
     },
