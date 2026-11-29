@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-11-29T01:31:18.361Z",
+  "updatedAt": "2026-11-29T01:35:35.754Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -59,7 +59,7 @@
       "coach": false,
       "color": "#FF8A3D",
       "ds": 1,
-      "nc": 0,
+      "nc": 1,
       "usd": 342,
       "samples": [
         {
@@ -69,7 +69,13 @@
           "at": "2026-10-05"
         }
       ],
-      "customers": [],
+      "customers": [
+        {
+          "id": "mx163j2in896",
+          "name": "Zhanna - Shampoo/Conditioner",
+          "at": "2026-11-28"
+        }
+      ],
       "sales": [
         {
           "id": "mu37tnv1jpwv",
