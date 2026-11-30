@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-11-29T01:35:35.754Z",
+  "updatedAt": "2026-11-30T17:38:01.521Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -587,15 +587,129 @@
       "name": "Elijah & Autumn",
       "coach": false,
       "color": "#9BE15D",
-      "ds": 1,
-      "nc": 5,
-      "usd": 282.5,
+      "ds": 20,
+      "nc": 12,
+      "usd": 992.5,
       "samples": [
         {
           "id": "mu4ccdwv6lx2",
           "name": "Colin",
           "product": "Protein",
           "at": "2026-09-16"
+        },
+        {
+          "id": "mx3jx2nlboq8",
+          "name": "Austin",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl0ujv",
+          "name": "Mark",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlrxzh",
+          "name": "Jacob",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlzlsb",
+          "name": "Karla",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlpqcz",
+          "name": "Seth",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlopvs",
+          "name": "Daniel",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlvmzg",
+          "name": "Ms. Oliver",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nley6i",
+          "name": "Mark and Madison",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nldzth",
+          "name": "Alex Cow",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlolj4",
+          "name": "Mikey",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlf3ig",
+          "name": "Joshua",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nleryy",
+          "name": "Ben",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlwzoi",
+          "name": "Bill",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlcs0w",
+          "name": "Cameron",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlra7e",
+          "name": "Shannon",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl4ds7",
+          "name": "Shawn",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlu28c",
+          "name": "Axel",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl2kf8",
+          "name": "Suzanne",
+          "product": "",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl6z5n",
+          "name": "Jalen",
+          "product": "",
+          "at": "2026-11-30"
         }
       ],
       "customers": [
@@ -623,6 +737,41 @@
           "id": "mv05boiz1c6v",
           "name": "Maria",
           "at": "2026-10-08"
+        },
+        {
+          "id": "mx3jx2nlstqn",
+          "name": "Jalen",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlvrlf",
+          "name": "Luke",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl4wt0",
+          "name": "Mikey",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlvibp",
+          "name": "Joshua",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlwqzk",
+          "name": "Suzanne",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlgw36",
+          "name": "Angel",
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlra8i",
+          "name": "Jaela",
+          "at": "2026-11-30"
         }
       ],
       "sales": [
@@ -667,6 +816,72 @@
           "product": "Vitamin C Serum - Maria",
           "usd": 67,
           "at": "2026-10-08"
+        },
+        {
+          "id": "mx3jx2nl3obg",
+          "product": "Membership purchase",
+          "usd": 250,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlznxv",
+          "product": "Protein",
+          "usd": 65,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl25f4",
+          "product": "Hand Cream",
+          "usd": 18,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlybkm",
+          "product": "Vitamin C",
+          "usd": 60,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlmbcb",
+          "product": "Carb Blockers",
+          "usd": 40,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl26rm",
+          "product": "Omega 3",
+          "usd": 30,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl04gn",
+          "product": "Creatine",
+          "usd": 62,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlvmt9",
+          "product": "Chocolate Whey",
+          "usd": 65,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlzaxp",
+          "product": "Energy Drink",
+          "usd": 40,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nlyio9",
+          "product": "Energy Drink",
+          "usd": 40,
+          "at": "2026-11-30"
+        },
+        {
+          "id": "mx3jx2nl2chk",
+          "product": "Energy Drink",
+          "usd": 40,
+          "at": "2026-11-30"
         }
       ]
     },
