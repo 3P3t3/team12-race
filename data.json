@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-01T21:59:27.102Z",
+  "updatedAt": "2026-12-02T05:14:39.974Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -944,10 +944,35 @@
       "name": "Tianna",
       "coach": false,
       "color": "#FF5C8A",
-      "ds": 0,
+      "ds": 4,
       "nc": 1,
       "usd": 109,
-      "samples": [],
+      "samples": [
+        {
+          "id": "mx5o8t7qj58g",
+          "name": "Nephew",
+          "product": "Preworkout, XS Protein, Muscle Multiplier",
+          "at": "2026-12-01"
+        },
+        {
+          "id": "mx5o8t7qxqdk",
+          "name": "Nephew's Wife",
+          "product": "Preworkout, XS Protein, Muscle Multiplier, Double X",
+          "at": "2026-12-01"
+        },
+        {
+          "id": "mx5o8t7qwjza",
+          "name": "Cousin",
+          "product": "Protein, Muscle Multiplier",
+          "at": "2026-12-01"
+        },
+        {
+          "id": "mx5o8t7qao4g",
+          "name": "Bebeith",
+          "product": "Double X, Menopause, Energy Drink, Focus Tablets",
+          "at": "2026-12-01"
+        }
+      ],
       "customers": [
         {
           "id": "mu5tle6mtgv2",
