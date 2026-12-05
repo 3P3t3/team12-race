@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-02T05:14:39.974Z",
+  "updatedAt": "2026-12-05T16:58:14.112Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -137,7 +137,7 @@
       "name": "Dylan Young",
       "coach": false,
       "color": "#FFC53D",
-      "ds": 21,
+      "ds": 23,
       "nc": 4,
       "usd": 230,
       "samples": [
@@ -266,6 +266,18 @@
           "name": "Dewayne",
           "product": "XS + Preworkout",
           "at": "2026-11-27"
+        },
+        {
+          "id": "mxanp5uoq7t1",
+          "name": "Kumani",
+          "product": "XS + Hydration Packet",
+          "at": "2026-12-05"
+        },
+        {
+          "id": "mxanp5uoxfse",
+          "name": "Carter",
+          "product": "XS",
+          "at": "2026-12-05"
         }
       ],
       "customers": [
