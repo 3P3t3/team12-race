@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-05T16:58:14.112Z",
+  "updatedAt": "2026-12-07T03:15:55.717Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -137,7 +137,7 @@
       "name": "Dylan Young",
       "coach": false,
       "color": "#FFC53D",
-      "ds": 23,
+      "ds": 24,
       "nc": 4,
       "usd": 230,
       "samples": [
@@ -278,6 +278,12 @@
           "name": "Carter",
           "product": "XS",
           "at": "2026-12-05"
+        },
+        {
+          "id": "mxcp7dfn8xym",
+          "name": "Cousin & Alvin",
+          "product": "XS + Protein Bars",
+          "at": "2026-12-06"
         }
       ],
       "customers": [
