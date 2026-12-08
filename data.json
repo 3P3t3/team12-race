@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-08T03:15:32.488Z",
+  "updatedAt": "2026-12-08T03:17:39.692Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -1118,8 +1118,8 @@
       "coach": true,
       "color": "#3DDC97",
       "ds": 8,
-      "nc": 6,
-      "usd": 632,
+      "nc": 9,
+      "usd": 782,
       "samples": [
         {
           "id": "mu7y7ere32i4",
@@ -1200,6 +1200,21 @@
           "id": "mw9qxu5efk0l",
           "name": "Lesley - PB Bars",
           "at": "2026-11-09"
+        },
+        {
+          "id": "mxe4pgbv42b0",
+          "name": "Jose - Iron Tablets",
+          "at": "2026-12-07"
+        },
+        {
+          "id": "mxe4pgbvifsg",
+          "name": "Westin - Creatine",
+          "at": "2026-12-07"
+        },
+        {
+          "id": "mxe4pgbvbvcq",
+          "name": "Dustin - Creatine",
+          "at": "2026-12-07"
         }
       ],
       "sales": [
@@ -1256,6 +1271,24 @@
           "product": "PB Bars",
           "usd": 42,
           "at": "2026-11-09"
+        },
+        {
+          "id": "mxe4pgbvrq8t",
+          "product": "Iron Tablets x2 - Jose",
+          "usd": 40,
+          "at": "2026-12-07"
+        },
+        {
+          "id": "mxe4pgbvnlcp",
+          "product": "Creatine - Westin",
+          "usd": 55,
+          "at": "2026-12-07"
+        },
+        {
+          "id": "mxe4pgbv7q0m",
+          "product": "Creatine - Dustin",
+          "usd": 55,
+          "at": "2026-12-07"
         }
       ]
     },
