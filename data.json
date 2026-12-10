@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-08T03:17:39.692Z",
+  "updatedAt": "2026-12-10T03:59:46.682Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -143,7 +143,7 @@
       "name": "Dylan Young",
       "coach": false,
       "color": "#FFC53D",
-      "ds": 24,
+      "ds": 25,
       "nc": 4,
       "usd": 230,
       "samples": [
@@ -290,6 +290,12 @@
           "name": "Cousin & Alvin",
           "product": "XS + Protein Bars",
           "at": "2026-12-06"
+        },
+        {
+          "id": "mxh13bi2v56z",
+          "name": "Nick",
+          "product": "Post Workout + Protein Bar",
+          "at": "2026-12-09"
         }
       ],
       "customers": [
