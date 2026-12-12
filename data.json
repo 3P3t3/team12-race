@@ -1,14 +1,14 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-10T03:59:46.682Z",
+  "updatedAt": "2026-12-12T21:34:17.816Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
       "name": "Riley Jackson",
       "coach": false,
       "color": "#FF5C8A",
-      "ds": 4,
+      "ds": 6,
       "nc": 1,
       "usd": 85,
       "samples": [
@@ -35,6 +35,18 @@
           "name": "Michael Jordan",
           "product": "",
           "at": "2026-12-06"
+        },
+        {
+          "id": "mxkxn55kqxs2",
+          "name": "Thalia",
+          "product": "XS Drink + Skincare Vitamin C",
+          "at": "2026-12-12"
+        },
+        {
+          "id": "mxkxn55kbcy7",
+          "name": "Elijah",
+          "product": "XS Drink + Magnesium",
+          "at": "2026-12-12"
         }
       ],
       "customers": [
@@ -143,7 +155,7 @@
       "name": "Dylan Young",
       "coach": false,
       "color": "#FFC53D",
-      "ds": 25,
+      "ds": 26,
       "nc": 4,
       "usd": 230,
       "samples": [
@@ -296,6 +308,12 @@
           "name": "Nick",
           "product": "Post Workout + Protein Bar",
           "at": "2026-12-09"
+        },
+        {
+          "id": "mxkxn55kdb6b",
+          "name": "Branden",
+          "product": "XS + Focus Pack",
+          "at": "2026-12-12"
         }
       ],
       "customers": [
