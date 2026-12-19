@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-12T21:34:17.816Z",
+  "updatedAt": "2026-12-19T07:06:08.432Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -155,7 +155,7 @@
       "name": "Dylan Young",
       "coach": false,
       "color": "#FFC53D",
-      "ds": 26,
+      "ds": 27,
       "nc": 4,
       "usd": 230,
       "samples": [
@@ -314,6 +314,12 @@
           "name": "Branden",
           "product": "XS + Focus Pack",
           "at": "2026-12-12"
+        },
+        {
+          "id": "mxu2pne8a1oj",
+          "name": "Johnston",
+          "product": "Whey + Coco Water",
+          "at": "2026-12-18"
         }
       ],
       "customers": [
