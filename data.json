@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-22T16:50:01.322Z",
+  "updatedAt": "2026-12-22T18:13:15.822Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -677,8 +677,8 @@
       "coach": false,
       "color": "#9BE15D",
       "ds": 20,
-      "nc": 12,
-      "usd": 992.5,
+      "nc": 16,
+      "usd": 1181.5,
       "samples": [
         {
           "id": "mu4ccdwv6lx2",
@@ -861,6 +861,26 @@
           "id": "mx3jx2nlra8i",
           "name": "Jaela",
           "at": "2026-11-30"
+        },
+        {
+          "id": "mxz0v4q6powt",
+          "name": "Aaron",
+          "at": "2026-12-22"
+        },
+        {
+          "id": "mxz0v4q6l2my",
+          "name": "Kerelos",
+          "at": "2026-12-22"
+        },
+        {
+          "id": "mxz0v4q65eh5",
+          "name": "Dori",
+          "at": "2026-12-22"
+        },
+        {
+          "id": "mxz0v4q6bcf0",
+          "name": "Kelly",
+          "at": "2026-12-22"
         }
       ],
       "sales": [
@@ -971,6 +991,36 @@
           "product": "Energy Drink",
           "usd": 40,
           "at": "2026-11-30"
+        },
+        {
+          "id": "mxz0v4q6j7iz",
+          "product": "Exfoliator Face Wash",
+          "usd": 22,
+          "at": "2026-12-22"
+        },
+        {
+          "id": "mxz0v4q6yh5k",
+          "product": "Omegas",
+          "usd": 42,
+          "at": "2026-12-22"
+        },
+        {
+          "id": "mxz0v4q67b9v",
+          "product": "Twist Tubes",
+          "usd": 24,
+          "at": "2026-12-22"
+        },
+        {
+          "id": "mxz0v4q6p9wu",
+          "product": "Energy Drinks x2",
+          "usd": 80,
+          "at": "2026-12-22"
+        },
+        {
+          "id": "mxz0v4q6mh97",
+          "product": "Vitamin C",
+          "usd": 21,
+          "at": "2026-12-22"
         }
       ]
     },
