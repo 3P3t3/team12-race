@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-19T07:06:08.432Z",
+  "updatedAt": "2026-12-22T07:17:44.432Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -155,7 +155,7 @@
       "name": "Dylan Young",
       "coach": false,
       "color": "#FFC53D",
-      "ds": 27,
+      "ds": 28,
       "nc": 4,
       "usd": 230,
       "samples": [
@@ -320,6 +320,12 @@
           "name": "Johnston",
           "product": "Whey + Coco Water",
           "at": "2026-12-18"
+        },
+        {
+          "id": "mxydg4fky2zc",
+          "name": "Roger",
+          "product": "Preworkout",
+          "at": "2026-12-21"
         }
       ],
       "customers": [
