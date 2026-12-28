@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-28T03:34:24.255Z",
+  "updatedAt": "2026-12-28T20:44:45.852Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -155,7 +155,7 @@
       "name": "Dylan Young",
       "coach": false,
       "color": "#FFC53D",
-      "ds": 29,
+      "ds": 30,
       "nc": 4,
       "usd": 230,
       "samples": [
@@ -332,6 +332,12 @@
           "name": "Bally",
           "product": "GI Primer",
           "at": "2026-12-22"
+        },
+        {
+          "id": "my7qx2n091d8",
+          "name": "David",
+          "product": "Hydration",
+          "at": "2026-12-28"
         }
       ],
       "customers": [
