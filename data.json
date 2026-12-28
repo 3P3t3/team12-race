@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-22T18:13:15.822Z",
+  "updatedAt": "2026-12-28T03:34:24.255Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -676,9 +676,9 @@
       "name": "Elijah & Autumn",
       "coach": false,
       "color": "#9BE15D",
-      "ds": 20,
+      "ds": 25,
       "nc": 16,
-      "usd": 1181.5,
+      "usd": 1310.82,
       "samples": [
         {
           "id": "mu4ccdwv6lx2",
@@ -799,6 +799,36 @@
           "name": "Jalen",
           "product": "",
           "at": "2026-11-30"
+        },
+        {
+          "id": "my6q40sf75nw",
+          "name": "Bryce",
+          "product": "",
+          "at": "2026-12-27"
+        },
+        {
+          "id": "my6q40sf8dx0",
+          "name": "Jesus",
+          "product": "",
+          "at": "2026-12-27"
+        },
+        {
+          "id": "my6q40sfv61t",
+          "name": "Martin",
+          "product": "",
+          "at": "2026-12-27"
+        },
+        {
+          "id": "my6q40sf2o05",
+          "name": "Aaron",
+          "product": "",
+          "at": "2026-12-27"
+        },
+        {
+          "id": "my6q40sfu7do",
+          "name": "Frank",
+          "product": "",
+          "at": "2026-12-27"
         }
       ],
       "customers": [
@@ -1021,6 +1051,30 @@
           "product": "Vitamin C",
           "usd": 21,
           "at": "2026-12-22"
+        },
+        {
+          "id": "my6q40sf0dty",
+          "product": "Body Milk x3",
+          "usd": 49.32,
+          "at": "2026-12-27"
+        },
+        {
+          "id": "my6q40sf7hb3",
+          "product": "Tea x2",
+          "usd": 36,
+          "at": "2026-12-27"
+        },
+        {
+          "id": "my6q40sfqx8n",
+          "product": "Rose All Day Toner",
+          "usd": 22,
+          "at": "2026-12-27"
+        },
+        {
+          "id": "my6q40sfxqse",
+          "product": "Glow Boss",
+          "usd": 22,
+          "at": "2026-12-27"
         }
       ]
     },
