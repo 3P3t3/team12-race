@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-28T20:44:45.852Z",
+  "updatedAt": "2026-12-30T22:38:17.672Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -155,7 +155,7 @@
       "name": "Dylan Young",
       "coach": false,
       "color": "#FFC53D",
-      "ds": 30,
+      "ds": 31,
       "nc": 4,
       "usd": 230,
       "samples": [
@@ -338,6 +338,12 @@
           "name": "David",
           "product": "Hydration",
           "at": "2026-12-28"
+        },
+        {
+          "id": "myapus07j1n1",
+          "name": "Konnor",
+          "product": "Hydration",
+          "at": "2026-12-30"
         }
       ],
       "customers": [
