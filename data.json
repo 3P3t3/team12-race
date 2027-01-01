@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2026-12-30T22:38:17.672Z",
+  "updatedAt": "2027-01-01T00:30:02.881Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -1178,7 +1178,7 @@
       "color": "#FF8A3D",
       "ds": 0,
       "nc": 1,
-      "usd": 560,
+      "usd": 760,
       "samples": [],
       "customers": [
         {
@@ -1199,6 +1199,12 @@
           "product": "Twist Tubes + Blood Orange",
           "usd": 60,
           "at": "2026-10-15"
+        },
+        {
+          "id": "myc9acg1u21f",
+          "product": "Longevity Cream + Magnesium Vitamins - Rosa & Grandma",
+          "usd": 200,
+          "at": "2026-12-31"
         }
       ]
     },
