@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2027-01-01T00:30:23.410Z",
+  "updatedAt": "2027-01-01T00:31:46.855Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -1178,7 +1178,7 @@
       "color": "#FF8A3D",
       "ds": 0,
       "nc": 3,
-      "usd": 760,
+      "usd": 1760,
       "samples": [],
       "customers": [
         {
@@ -1214,6 +1214,12 @@
           "id": "myc9acg1u21f",
           "product": "Longevity Cream + Magnesium Vitamins - Rosa & Grandma",
           "usd": 200,
+          "at": "2026-12-31"
+        },
+        {
+          "id": "myc9cko7ldlj",
+          "product": "Mom's Husband",
+          "usd": 1000,
           "at": "2026-12-31"
         }
       ]
