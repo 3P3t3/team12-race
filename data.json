@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2027-01-01T00:30:02.881Z",
+  "updatedAt": "2027-01-01T00:30:23.410Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -1177,7 +1177,7 @@
       "coach": false,
       "color": "#FF8A3D",
       "ds": 0,
-      "nc": 1,
+      "nc": 3,
       "usd": 760,
       "samples": [],
       "customers": [
@@ -1185,6 +1185,16 @@
           "id": "muay5h6mji7s",
           "name": "Roody - GI, Vitamins, All in 1 Shakes, CBD, Bars",
           "at": "2026-09-21"
+        },
+        {
+          "id": "myc9asaamki3",
+          "name": "Rosa - Longevity Cream + Magnesium Vitamins",
+          "at": "2026-12-31"
+        },
+        {
+          "id": "myc9asaangns",
+          "name": "Grandma - Longevity Cream + Magnesium Vitamins",
+          "at": "2026-12-31"
         }
       ],
       "sales": [
