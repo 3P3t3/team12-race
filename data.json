@@ -1,7 +1,7 @@
 {
   "start": "2026-09-14",
   "end": "2027-01-01",
-  "updatedAt": "2027-01-01T03:45:00.854Z",
+  "updatedAt": "2027-01-02T01:52:37.745Z",
   "people": [
     {
       "id": "mu1j8g4abzip",
@@ -157,7 +157,7 @@
       "color": "#FFC53D",
       "ds": 31,
       "nc": 6,
-      "usd": 298.53,
+      "usd": 423.53,
       "samples": [
         {
           "id": "mu6c87dzb4sn",
@@ -414,6 +414,12 @@
           "product": "Sleep Health - Cousin",
           "usd": 35,
           "at": "2026-12-31"
+        },
+        {
+          "id": "mydroeb56jgm",
+          "product": "Mom",
+          "usd": 125,
+          "at": "2027-01-01"
         }
       ]
     },
